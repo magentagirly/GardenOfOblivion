@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 015e42b516262db4083fcff937417375, type: 3}
+  m_Name: Level_02
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  sceneName: Gameplay_02
+  displayName: "\u041A\u0440\u0438\u0441\u0442\u0430\u043B\u044C\u043D\u044B\u0439
+    \u0440\u0430\u0437\u043B\u043E\u043C"
+  waves:
+  - {fileID: 11400000, guid: 3659189b88558f545a6f7459a58182d9, type: 2}
+  - {fileID: 11400000, guid: fb392631577a0024489214c2d16d3828, type: 2}
+  - {fileID: 11400000, guid: abefd72ccada50b44a9ff820d513be50, type: 2}
+  - {fileID: 11400000, guid: 6ba94c275ad37944abd4407e8cbe604d, type: 2}
+  startingGold: 120
+  startingLives: 20

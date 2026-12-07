@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83bb9bfab1d249c488f91f9cc3c93f24, type: 3}
+  m_Name: L3_Wave_01
+  m_EditorClassIdentifier: Assembly-CSharp::WaveData
+  groups:
+  - enemyData: {fileID: 11400000, guid: 969994b5baf76114ca35e827f66a7d99, type: 2}
+    count: 6
+    interval: 0.8
+    delayBefore: 0
+  - enemyData: {fileID: 11400000, guid: 9267882639afc184e8239e1aeca4b4d3, type: 2}
+    count: 3
+    interval: 0.6
+    delayBefore: 3
+  breakAfter: 5

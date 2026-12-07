@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1559539e1d9ad204196fae64685cce23, type: 3}
+  m_Name: Tower_Stasis_T3
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  towerName: Stasis3
+  prefab: {fileID: 1327028334917685956, guid: ea4a6e123e576304a99c3ef0db02a6c4, type: 3}
+  buildCost: 50
+  range: 4
+  fireRate: 1.5
+  damage: 0
+  attackType: 2
+  canTargetFlying: 1
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 10
+  slowMultiplier: 0.5
+  slowDuration: 2
+  nextUpgrade: {fileID: 0}
+  upgradeCost: 0

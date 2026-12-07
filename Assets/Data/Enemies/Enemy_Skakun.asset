@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3c0e1d9775f8794e9a108bd8ed8ffc7, type: 3}
+  m_Name: Enemy_Skakun
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  enemyId: skakun
+  prefab: {fileID: 4449638428566560268, guid: 5e8d4feb45c55b34092e9fd9500a160f, type: 3}
+  maxHealth: 25
+  moveSpeed: 4
+  goldReward: 8
+  behaviorType: 1
